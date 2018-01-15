@@ -2,9 +2,11 @@
 apt install perl
 
 # Installer avec synaptic
- libwww-mechanize-perl
- DateTime pour Perl
- libio-tee-perl
+libwww-mechanize-perl
+
+DateTime pour Perl
+
+libio-tee-perl
 
 # Lancer la commande
 cd /home/user/sitemap-folder/
