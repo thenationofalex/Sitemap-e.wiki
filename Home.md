@@ -4,7 +4,9 @@ apt install perl
 # Installer avec synaptic
 libwww-mechanize-perl
 
-DateTime pour Perl
+DateTime pour Perl<br/>
+For Debian or Kali Linux<br/>
+apt-get install libdatetime-perl
 
 libio-tee-perl
 
